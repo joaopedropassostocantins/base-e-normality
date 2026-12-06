@@ -1,0 +1,22 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Correctness tests
+        run: python -m pytest -q tests
+      - name: Small end-to-end run
+        run: |
+          python scripts/run_experiment.py --n 20000 --null-reps 4 --workers 2 --out ci_results
+          python scripts/analyze.py ci_results

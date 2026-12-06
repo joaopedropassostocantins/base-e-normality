@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "base-e-normality: certified beta-expansions and statistical tests of normality in base e"
+authors:
+  - family-names: "Passos"
+    given-names: "Joao Pedro Pereira"
+    affiliation: "Universidade Federal do Tocantins (UFT)"
+version: "0.1.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/joaopedropassostocantins/base-e-normality"
+keywords:
+  - beta-expansion
+  - normal numbers
+  - Parry measure
+  - base e
+  - experimental mathematics
