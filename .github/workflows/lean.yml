@@ -1,0 +1,39 @@
+name: lean
+
+on:
+  push:
+    paths:
+      - "lean/**"
+      - ".github/workflows/lean.yml"
+  pull_request:
+    paths:
+      - "lean/**"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch Mathlib build cache
+        run: lake exe cache get
+      - name: Build and check for sorry
+        run: |
+          set +e
+          lake build 2>&1 | tee build.log
+          status=${PIPESTATUS[0]}
+          if grep -q "declaration uses 'sorry'" build.log; then status=1; fi
+          {
+            echo "### lake build (exit $status)"
+            echo '```'
+            grep -E "error|warning|sorry" build.log | head -60
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          grep -E "error" build.log | head -30 | while IFS= read -r line; do echo "::error::$line"; done
+          exit $status
