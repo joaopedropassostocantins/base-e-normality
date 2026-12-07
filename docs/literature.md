@@ -28,6 +28,15 @@ who know one are asked to open an issue.
   normality of irrational algebraic numbers. Mathematics of Computation,
   v. 82, p. 1837-1858, 2013.
 
+## Integer relations and BBP formulas
+
+* BAILEY, D. H.; BORWEIN, P.; PLOUFFE, S. On the rapid computation of various
+  polylogarithmic constants. Mathematics of Computation, v. 66, n. 218,
+  p. 903-913, 1997.
+* FERGUSON, H. R. P.; BAILEY, D. H.; ARNO, S. Analysis of PSLQ, an integer
+  relation finding algorithm. Mathematics of Computation, v. 68, n. 225,
+  p. 351-369, 1999.
+
 ## Equidistribution of beta^n x mod 1
 
 * KOKSMA, J. F. Ein mengentheoretischer Satz ueber die Gleichverteilung

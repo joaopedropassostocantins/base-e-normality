@@ -5,8 +5,22 @@ with a calibrated battery of statistical tests of beta-normality. The main
 question: do the digits of pi in base e (digits 0, 1, 2) behave like a
 typical point of the Parry measure?
 
-**Status: v0.1, open for review.** Issues and pull requests are welcome,
+**Status: v0.2, open for review.** Issues and pull requests are welcome,
 especially on the statistics and on prior literature (docs/literature.md).
+
+## New in v0.2 (details: docs/results-v0.2.md)
+
+* **PSLQ:** no BBP-type formula for pi in bases e, e^2, e^3 with periods up
+  to 16 (degree 1) or 8 (degrees 1 and 2); every such integer relation has
+  Euclidean norm above about 10^23 (72 cases, 700 and 875 digits; the
+  original BBP formula in base 16 is recovered as a control).
+* **Lean 4:** the periodicity lemma (eventually periodic digits imply
+  x in Q(beta)) and its corollary for algebraic bases, compiled in CI
+  against Mathlib v4.36.0 without `sorry` (`lean/`).
+* **LIL pilot at 4x10^6 digits:** 16 series in bases e, pi, phi, sqrt(5);
+  all within the Brownian null; no difference between algebraic and
+  transcendental bases (Welch p = 0.21). 10^8 digits is out of reach of the
+  current quadratic engine (about 33 hours and 18 GB per series).
 
 ## Results (v0.1)
 
@@ -62,6 +76,8 @@ stopped if interrupted.
   (unconditional and conditional on Schanuel's conjecture), next cycles.
 * `docs/literature.md`: references and novelty check.
 * `paper/outline.md`: outline of an expository article.
+* `lean/`: Lean 4 formalization (Mathlib), built by `.github/workflows/lean.yml`.
+* `scripts/pslq_bbp.py`, `scripts/lil_study.py`: v0.2 experiments.
 
 ## Resumo em português
 

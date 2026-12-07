@@ -66,9 +66,11 @@ periodic. Schanuel applied to (1, i pi) gives that e and pi are
 algebraically independent, hence pi is not in Q(e) and e is not in Q(pi);
 applied to (1, ln 2) it gives the same for ln 2 and e.
 
-Next: formalize Lemma 1 and the first corollary in Lean 4 (Mathlib), with
-Schanuel's conjecture as an explicit hypothesis for the conditional part.
-The Lean files will be added only after they compile.
+Status (v0.2): Lemma 1 and the corollary for algebraic bases are formalized
+in `lean/BetaExpansion/Periodicity.lean` and compile in CI against Mathlib
+v4.36.0 without `sorry`. Next: the corollary for transcendental bases, via
+`RatFunc.transcendental_of_ne_C`, and the conditional theorem with Schanuel's
+conjecture as an explicit hypothesis.
 
 ## Cycle 3: search for a BBP-type formula in base e
 
@@ -78,11 +80,16 @@ The Lean files will be added only after they compile.
   sum_k e^(-k) / (a k + b)^s; a negative result gives explicit height
   bounds that exclude such relations.
 * A positive result would open the Bailey-Crandall route in base e.
+* Status (v0.2): 72 cases (b = e, e^2, e^3; periods up to 16 in degree 1
+  and up to 8 in degrees 1 and 2), no relation, every relation excluded
+  below Euclidean norm about 10^23. See docs/results-v0.2.md.
 
 ## Cycle 4: scale and new constants
 
-* 10^7 to 10^8 digits per series (the block engine is linear in the
-  number of blocks; memory is the constraint).
+* Status (v0.2): 4x10^6 digits for 16 series with an LIL pilot (no
+  difference between base types). 10^8 digits needs about 33 hours and
+  18 GB per series with the current quadratic engine; a subquadratic
+  algorithm is an open engineering question.
 * zeta(3) and Catalan's constant via binary-splitting series.
 * Joint study of the free spiral (e^n x mod 1) and the pruned spiral
   (beta-expansion orbit): is there any measurable link between the two?

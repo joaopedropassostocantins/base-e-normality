@@ -77,3 +77,15 @@ def test_parry_golden_ratio_closed_form():
 
 def test_parry_entropy_is_one_nat_in_base_e():
     assert abs(Parry("e").entropy() - 1.0) < 1e-15
+
+
+def test_pslq_recovers_original_bbp_formula():
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "scripts"))
+    import pslq_bbp
+
+    res = pslq_bbp.case("control b=16", lambda: mpmath.mpf(16), 8, 1, 120)
+    rel = res["dps_120"]["relation"]
+    assert rel is not None and res["dps_120"]["relation_verified"]
+    scale = -rel["pi"]
+    assert {k: v // scale for k, v in rel.items() if v} == {
+        "pi": -1, "S(8,1,1)": 4, "S(8,4,1)": -2, "S(8,5,1)": -1, "S(8,6,1)": -1}
