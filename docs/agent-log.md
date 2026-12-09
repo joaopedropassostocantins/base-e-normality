@@ -111,3 +111,10 @@ Outcome
 * Lean push workflow 48300707788 passed on 07dc0c24 (third iteration); build emitted no sorry diagnostic. #print axioms reported [propext, Classical.choice, Quot.sound].
 * Python: 17 passed. The corollary works for any bounded sequence and does not assume greediness.
 * This theorem is not a statement of normality.
+
+## 2026-12-09: L2
+
+Plan
+* Search pinned Mathlib and open pull requests for the exact odd-dimensional theorem.
+* Formalize the determinant sign argument on the punctured real vector space.
+* Verify the theorem in lean CI without sorry and inspect printed axioms.
