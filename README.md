@@ -5,8 +5,18 @@ with a calibrated battery of statistical tests of beta-normality. The main
 question: do the digits of pi in base e (digits 0, 1, 2) behave like a
 typical point of the Parry measure?
 
-**Status: v0.2, open for review.** Issues and pull requests are welcome,
+**Status: v0.3, open for review.** Paper draft in preparation (see `paper/PLAN.md`). Issues and pull requests are welcome,
 especially on the statistics and on prior literature (docs/literature.md).
+
+## New in v0.3
+
+* **Figures for the paper** (`paper/figures/`): five reproducible figures, each with
+  script, PDF, PNG, caption and numerical checks.
+* **Logical audit** (`docs/audit.md`): a non-normal witness, sum of e^(-k^2), satisfies
+  every property established here for pi, so none of them, alone or together, implies
+  normality. Verified in code (`scripts/audit_counterexample.py`, test included).
+* **Manuscript plan and missions** (`paper/PLAN.md`, `docs/missions.md`) and rules for
+  automated agents (`AGENTS.md`).
 
 ## New in v0.2 (details: docs/results-v0.2.md)
 
@@ -77,6 +87,8 @@ stopped if interrupted.
 * `docs/literature.md`: references and novelty check.
 * `paper/outline.md`: outline of an expository article.
 * `lean/`: Lean 4 formalization (Mathlib), built by `.github/workflows/lean.yml`.
+* `docs/audit.md`: what the repository does and does not establish.
+* `paper/`: manuscript plan and figures; `docs/missions.md`, `docs/agent-log.md`: work plan and log.
 * `scripts/pslq_bbp.py`, `scripts/lil_study.py`: v0.2 experiments.
 
 ## Resumo em português

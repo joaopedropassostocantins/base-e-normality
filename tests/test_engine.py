@@ -89,3 +89,15 @@ def test_pslq_recovers_original_bbp_formula():
     scale = -rel["pi"]
     assert {k: v // scale for k, v in rel.items() if v} == {
         "pi": -1, "S(8,1,1)": 4, "S(8,4,1)": -2, "S(8,5,1)": -1, "S(8,6,1)": -1}
+
+
+def test_audit_witness_is_greedy_and_not_normal():
+    n = 3000
+    ex = BlockExpander("e", n)
+    with mpmath.workprec(ex.P0 + 128):
+        x = mpmath.fsum(mpmath.exp(-mpmath.mpf(k * k)) for k in range(1, int((ex.P0 + 128) ** 0.5) + 4))
+    y, k = normalize(x, "e", ex.P0)
+    d = ex.digits(ex.fixed(y), n)
+    squares = {r * r for r in range(1, int(n ** 0.5) + 1)}
+    assert k == 0
+    assert d.tolist() == [1 if j + 1 in squares else 0 for j in range(n)]

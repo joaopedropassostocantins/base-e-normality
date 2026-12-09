@@ -5,8 +5,8 @@ authors:
   - family-names: "Passos"
     given-names: "Joao Pedro Pereira"
     affiliation: "Universidade Federal do Tocantins (UFT)"
-version: "0.2.0"
-date-released: "2026-12-06"
+version: "0.3.0"
+date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/joaopedropassostocantins/base-e-normality"
 keywords:
