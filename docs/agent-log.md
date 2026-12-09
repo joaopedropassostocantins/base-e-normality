@@ -134,3 +134,7 @@ Plan
 * Add explicit print-axioms checks for all exported theorems.
 * Run the module through the existing lean workflow.
 * Record the observed kernel dependencies verbatim.
+
+Outcome
+* The lean run 48303254362 passed. All six exported theorem printouts report exactly propext, Classical.choice and Quot.sound; no sorry diagnostics or sorryAx.
+* Python: 17 passed. TeX scaffold and review exhibits recompiled without source changes.

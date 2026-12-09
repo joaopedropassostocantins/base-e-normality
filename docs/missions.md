@@ -34,7 +34,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
 - [x] L2 Odd-dimensional real algebras have zero divisors (statement in
   `docs/research-program.md` style; proof by the sign of det(L_a) and connectedness).
   First check that it is not already in Mathlib or in an open pull request. Same time box.
-- [~] L3 `#print axioms` for every main theorem; record the output in `lean/AXIOMS.md`.
+- [x] L3 `#print axioms` for every main theorem; record the output in `lean/AXIOMS.md`.
 
 ## Data products
 
