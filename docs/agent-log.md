@@ -35,3 +35,15 @@ Outcome
 * Checked the existing reference candidates against publisher records, DOI registrations, OEIS, arXiv or the original archived work; annotated each candidate with that source.
 * Python: 17 passed. BibTeX parsed the source with the plain style. No LaTeX input change in this mission.
 * The bibliography for submission must be selected and reverified by the author; other literature-map entries were not promoted into refs.bib.
+
+## 2026-12-09: P3
+
+Plan
+* Run the greedy example and nonnormal witness.
+* Check periodicity, Schanuel, and what PSLQ tests.
+* Save internal checkpoints for author-led writing.
+
+Outcome
+* Delivered internal checkpoints and distinguished finite-precision PSLQ from exact exclusions.
+* Python: 17 passed; the integer example and existing witness script were run. TeX content unchanged.
+* Manuscript sections require author-written prose for the Monthly under publisher rules.
