@@ -83,3 +83,15 @@ Outcome
 * Refereeing pass documented in paper/REVIEW.md; corrected misleading certification language in the scaffolding.
 * Python: 17 passed. Tectonic rebuilt scaffold; inspected exhibit pages and checked both PDFs for identity in text, URLs and metadata.
 * Full article length and substantive referee review remain contingent on the human-authored text.
+
+## 2026-12-09: P7
+
+Plan
+* Check Monthly requirements and shortlist Brazilian journals from official pages.
+* Package anonymous review material and draft only a factual AI-use record.
+* Write a gate checklist for any submission; do not contact editors or submit unfinished work.
+
+Outcome
+* Delivered the one-page anonymous scaffold, three-page exhibits, venue shortlist, factual AI-use record and author checklist.
+* Python: 17 passed. PDF page counts and anonymous text/metadata checked; nothing submitted.
+* Submission package blocked on human-approved author-written manuscript, journal selection and declarations. Cover letter must be authored for the Monthly; official style not present.

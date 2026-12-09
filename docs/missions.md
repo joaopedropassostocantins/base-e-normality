@@ -21,7 +21,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
 - [x] P6 Adversarial review (fresh pass, as if refereeing): overclaiming, unsupported
   numbers, unverifiable references, anonymity leaks, length (target 16 to 20 pages).
   Write findings to `paper/REVIEW.md` and fix them.
-- [ ] P7 Submission package, stop before submitting: anonymized PDF, cover letter draft,
+- [!] P7 Submission package, stop before submitting: anonymized PDF, cover letter draft,
   AI-use disclosure draft (check the publisher's current policy and cite it), checklist
   of what the human must do.
 
