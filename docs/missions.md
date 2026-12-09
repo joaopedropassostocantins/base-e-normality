@@ -43,5 +43,5 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
 
 ## Final
 
-- [ ] F1 Report in `docs/agent-log.md`: what was done, what is blocked, what needs a
+- [x] F1 Report in `docs/agent-log.md`: what was done, what is blocked, what needs a
   human decision.

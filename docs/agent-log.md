@@ -150,3 +150,40 @@ Outcome
 * A050948 generated at indices -1…9998 and A050949 at 0…9999. Directed MPFR rounding certified each floor; first 102 indexed terms of each matched the official OEIS b-files.
 * Replicated exactly at higher precision, byte-for-byte regeneration, matched both archived prefixes, verified hashes, and passed 23 Python tests. No changes to results/ or src/; TeX package unchanged.
 * No OEIS submission.
+
+## 2026-12-09: F1
+
+Plan
+* Reconcile all mission statuses with the actual artifacts and CI evidence.
+* Check the article versus dossier distinction, page counts, and items requiring an author.
+* Record the final round without changing prior results or submission status.
+
+Outcome
+* Reconciled the mission list with files and workflow evidence, ran all 23 tests, and verified PDF page counts and unchanged published results. The final Round summary follows.
+
+## Round summary
+
+### Completed and verified
+- P1: anonymous amsart scaffold with seven section plans; Tectonic build, rendered check and PDF metadata check. The journal template was not installed in the repo.
+- P2: checked twelve source candidates against the linked primary records; BibTeX parsed the candidate file and generated twelve entries.
+- P6: independent adversarial pass on available material; corrected certification language in the scaffold and documented risks in paper/REVIEW.md. Full referee review cannot precede the author's draft.
+- L1/L2: both formal statements accepted in Lean 4 and Mathlib v4.36.0; GitHub Actions passed with no sorry diagnostics. L1 and L2 use the three permitted standard axioms.
+- L3: printed dependency output for all six audited theorems, with a green lean workflow; see lean/AXIOMS.md.
+- D1: both 10,000-term b-files produced with outward rounding, with each of the first 102 indexed entries cross-checked against the official OEIS b-file. Both lists matched a second precision and the archived prefixes.
+- The final Python suite passed; both PDFs compiled and were visually reviewed, and results/ and src/ were not changed. No submission, payment or external PR.
+
+### Blocked and partial deliverables
+- P3/P4/P5: supplied mathematical checkpoints, numerical interpretations, generated PSLQ table and five compiled figure exhibits. The article sections must be authored by a human for the Monthly: Taylor & Francis rules prohibit AI first drafts. A manuscript suitable across the shortlisted venues was not claimed.
+- P7: delivered the anonymous internal PDFs, editorial shortlist, AI-use record and checklist. A finished manuscript, signed factual declarations and the first-choice venue remain necessary. The Monthly cover letter must be written by the author; the official template is absent. REMAT currently reports suspended intake.
+
+### Decisions for the human review
+1. Which venue should get the first submission: the Monthly or the Bulletin of the SBM?
+2. Is the working title final, and can the author supply the first full text and the venue's required template?
+3. Should the odd-dimensional algebra theorem and Hopf illustration be part of the paper, an appendix, or left out?
+4. Should the million-digit claim be presented as reproducibility only, or should a longer interval-certification run be commissioned before drafting?
+5. Can the author verify the final proofs/analysis and complete the venue-specific declarations of novelty, exclusive submission, authorship, funding and AI use?
+
+### PDF counts and vulnerable claims
+- Authoring scaffold: 1 page. Review exhibits: 3 pages. No article PDF exists; the 16–20-page target cannot be measured yet.
+- Prioritize scrutiny of the million-digit guard/fallback versus interval certification; the finite-precision PSLQ bounds versus exact exclusion; calibration using z-based Holm tails and a small Monte Carlo sample; empirical LIL/discrepancy comparisons; and the distinct notions of fixed points in the Hopf diagram.
+- The base-e normality of π remains open. No finite-digit or free-orbit calculation supplies a proof.
