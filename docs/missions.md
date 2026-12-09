@@ -5,7 +5,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
 
 ## Paper
 
-- [ ] P1 Skeleton. `paper/main.tex` (amsart now; switch to the official Monthly template
+- [x] P1 Skeleton. `paper/main.tex` (amsart now; switch to the official Monthly template
   when a human places it in `paper/template/`), section files `paper/sections/0N-*.tex`,
   `paper/refs.bib`. Done when the document compiles (or, if no TeX engine can be
   installed, when the log says so and `chktex`-style checks pass) and every section has a
