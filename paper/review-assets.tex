@@ -1,0 +1,21 @@
+\documentclass[11pt]{amsart}
+\usepackage{graphicx,booktabs,hyperref}
+\hypersetup{pdfauthor={},pdftitle={Counting in Nats: Internal Review Assets}}
+\newcommand{\exhibit}[2]{\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{figures/#1.pdf}
+\caption{#2}\end{figure}}
+\begin{document}
+\title{Counting in Nats: Internal Review Assets}
+\maketitle
+\emph{Authoring aid only. Do not submit.}
+\exhibit{fig1_spiral_circle_interval}{Logarithmic dilation, free fractional parts, and the greedy partition.}
+\exhibit{fig2_pisot_collapse}{Pisot collapse compared with selected finite free orbits.}
+\exhibit{fig3_parry_pi}{Greedy orbit and digit frequencies with a periodic control.}
+\exhibit{fig4_lil}{Finite-window fluctuation and discrepancy pilot.}
+\exhibit{fig5_hopf}{Spherical flow and Hopf fibres.}
+\begin{table}[htbp]
+\centering
+\caption{Minimum reported PSLQ log-norm estimate per family. Based on finite precision; not a rigorous exclusion for the exact input.}
+\input{tables/pslq}
+\end{table}
+\end{document}
