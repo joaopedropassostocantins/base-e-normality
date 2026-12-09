@@ -118,3 +118,5 @@ Plan
 * Search pinned Mathlib and open pull requests for the exact odd-dimensional theorem.
 * Formalize the determinant sign argument on the punctured real vector space.
 * Verify the theorem in lean CI without sorry and inspect printed axioms.
+
+* L2 CI iteration 1 (run 48301182077): the only build errors were in the continuity lemma, where Basis.coord_apply was not found. Iteration 2 uses basis dot notation to resolve the theorem in its actual namespace.

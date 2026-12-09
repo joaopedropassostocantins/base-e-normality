@@ -16,7 +16,7 @@ theorem exists_bilinear_zero_of_odd_finrank
     apply Continuous.matrix_det
     apply continuous_matrix
     intro i j
-    simpa only [LinearMap.toMatrix_apply, Basis.coord_apply, LinearMap.comp_apply,
+    simpa only [LinearMap.toMatrix_apply, b.coord_apply, LinearMap.comp_apply,
       LinearMap.flip_apply] using
       ((b.coord i).comp (mul.flip (b j))).continuous_of_finiteDimensional
   have hneg (x : A) : F (-x) = -F x := by
