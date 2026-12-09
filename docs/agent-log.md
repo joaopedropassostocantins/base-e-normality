@@ -104,3 +104,5 @@ Plan
 * Push the proof and check the lean job and printed axioms.
 
 * L1 CI iteration 1 (run 48299933141): elaborator found competing rational algebra instances; infer the equivalence and use its own scalar map explicitly in iteration 2.
+
+* L1 CI iteration 2 (run 48300332367): inference still selected the default rational scalar structure in field-equivalence projections. Iteration 3 moves the rational-function argument to a lemma over an arbitrary field, where the two instances cannot compete, then specializes to the rational reals.
