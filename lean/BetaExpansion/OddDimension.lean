@@ -1,4 +1,8 @@
-import Mathlib
+import Mathlib.Analysis.Normed.Module.Connected
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.LinearAlgebra.Determinant
+import Mathlib.Topology.Instances.Matrix
+import Mathlib.Tactic.Linarith
 
 namespace BetaExpansion
 
@@ -16,9 +20,10 @@ theorem exists_bilinear_zero_of_odd_finrank
     apply Continuous.matrix_det
     apply continuous_matrix
     intro i j
-    simpa only [LinearMap.toMatrix_apply, b.coord_apply, LinearMap.comp_apply,
-      LinearMap.flip_apply] using
+    have hEntry : Continuous (fun x : A => ((b.coord i).comp (mul.flip (b j))) x) :=
       ((b.coord i).comp (mul.flip (b j))).continuous_of_finiteDimensional
+    simpa only [LinearMap.toMatrix_apply, b.coord_apply, LinearMap.comp_apply,
+      LinearMap.flip_apply] using hEntry
   have hneg (x : A) : F (-x) = -F x := by
     change Matrix.det (LinearMap.toMatrix b b (mul (-x))) = _
     simp only [F, map_neg, Matrix.det_neg, Fintype.card_fin, hodd.neg_one_pow, neg_one_mul]
