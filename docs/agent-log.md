@@ -138,3 +138,15 @@ Plan
 Outcome
 * The lean run 48303254362 passed. All six exported theorem printouts report exactly propext, Classical.choice and Quot.sound; no sorry diagnostics or sorryAx.
 * Python: 17 passed. TeX scaffold and review exhibits recompiled without source changes.
+
+## 2026-12-09: D1
+
+Plan
+* Download official b-files read-only and preserve the correct offsets.
+* Generate 10,000 terms each with rigorous directed MPFR rounding.
+* Compare reconstructed rows to official prefixes, to an independent higher precision and to archived arrays; do not submit.
+
+Outcome
+* A050948 generated at indices -1…9998 and A050949 at 0…9999. Directed MPFR rounding certified each floor; first 102 indexed terms of each matched the official OEIS b-files.
+* Replicated exactly at higher precision, byte-for-byte regeneration, matched both archived prefixes, verified hashes, and passed 23 Python tests. No changes to results/ or src/; TeX package unchanged.
+* No OEIS submission.
