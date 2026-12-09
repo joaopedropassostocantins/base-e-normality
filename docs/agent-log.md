@@ -122,3 +122,8 @@ Plan
 * L2 CI iteration 1 (run 48301182077): the only build errors were in the continuity lemma, where Basis.coord_apply was not found. Iteration 2 uses basis dot notation to resolve the theorem in its actual namespace.
 
 * L2 CI iteration 2 (run 48301668217): the only failure was the coercion of a linear map to an entrywise function. Iteration 3 makes the function explicit and uses targeted imports. This exact source passed local Lean v4.36.0 with Mathlib v4.36.0 and the three allowed axioms before the push.
+
+Outcome
+* No exact existing theorem found in pinned sources or the searched Mathlib PRs. Proved the result for a bilinear multiplication on a real finite-dimensional normed space, with odd dimension strictly greater than one.
+* Lean workflow 48302801974 passed on 229ecab (third iteration), without sorry; #print axioms: [propext, Classical.choice, Quot.sound]. Local targeted build and Python (17 tests) passed.
+* No external PR opened. Whether to include the theorem in the article is a human editorial decision.

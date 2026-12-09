@@ -31,7 +31,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
   irrational algebraic number has an eventually periodic bounded digit sequence in base
   beta (key Mathlib ingredient: `RatFunc.transcendental_of_ne_C`). Time box: 8 CI
   iterations; if not green, record the blocker and move on.
-- [~] L2 Odd-dimensional real algebras have zero divisors (statement in
+- [x] L2 Odd-dimensional real algebras have zero divisors (statement in
   `docs/research-program.md` style; proof by the sign of det(L_a) and connectedness).
   First check that it is not already in Mathlib or in an open pull request. Same time box.
 - [ ] L3 `#print axioms` for every main theorem; record the output in `lean/AXIOMS.md`.
