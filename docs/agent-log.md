@@ -127,3 +127,10 @@ Outcome
 * No exact existing theorem found in pinned sources or the searched Mathlib PRs. Proved the result for a bilinear multiplication on a real finite-dimensional normed space, with odd dimension strictly greater than one.
 * Lean workflow 48302801974 passed on 229ecab (third iteration), without sorry; #print axioms: [propext, Classical.choice, Quot.sound]. Local targeted build and Python (17 tests) passed.
 * No external PR opened. Whether to include the theorem in the article is a human editorial decision.
+
+## 2026-12-09: L3
+
+Plan
+* Add explicit print-axioms checks for all exported theorems.
+* Run the module through the existing lean workflow.
+* Record the observed kernel dependencies verbatim.
