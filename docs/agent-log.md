@@ -95,3 +95,10 @@ Outcome
 * Delivered the one-page anonymous scaffold, three-page exhibits, venue shortlist, factual AI-use record and author checklist.
 * Python: 17 passed. PDF page counts and anonymous text/metadata checked; nothing submitted.
 * Submission package blocked on human-approved author-written manuscript, journal selection and declarations. Cover letter must be authored for the Monthly; official style not present.
+
+## 2026-12-09: L1
+
+Plan
+* Use RatFunc.algEquivOfTranscendental and the existing periodicity lemma.
+* Transport algebraicity to RatFunc; a constant would contradict irrationality.
+* Push the proof and check the lean job and printed axioms.

@@ -1,1 +1,2 @@
 import BetaExpansion.Periodicity
+import BetaExpansion.TranscendentalBase

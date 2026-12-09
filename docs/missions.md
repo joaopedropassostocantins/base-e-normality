@@ -27,7 +27,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
 
 ## Formal proofs (Lean 4, Mathlib v4.36.0, CI workflow `lean`)
 
-- [ ] L1 Corollary for transcendental bases: if beta > 1 is transcendental over Q, no
+- [~] L1 Corollary for transcendental bases: if beta > 1 is transcendental over Q, no
   irrational algebraic number has an eventually periodic bounded digit sequence in base
   beta (key Mathlib ingredient: `RatFunc.transcendental_of_ne_C`). Time box: 8 CI
   iterations; if not green, record the blocker and move on.
