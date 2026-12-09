@@ -10,7 +10,7 @@ Work order is top to bottom. Each mission ends with one commit on branch `paper-
   `paper/refs.bib`. Done when the document compiles (or, if no TeX engine can be
   installed, when the log says so and `chktex`-style checks pass) and every section has a
   one-paragraph plan.
-- [ ] P2 Bibliography. Every entry verified against a primary source (publisher page,
+- [x] P2 Bibliography. Every entry verified against a primary source (publisher page,
   DOI, arXiv, OEIS); record the verification URL in a comment in `refs.bib`. Remove any
   entry that cannot be verified.
 - [ ] P3 Technical core: sections 2, 3 and 6, with exact statements and short proofs;

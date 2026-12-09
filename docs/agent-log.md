@@ -23,3 +23,15 @@ Outcome
 * Anonymous amsart authoring skeleton and seven section plans added; official class absent from paper/template/.
 * Python: 17 passed. Static structural/identity checks passed. Native pdfLaTeX could not initialize pdflatex.fmt in this environment; portable Tectonic is being checked for the PDF handoff.
 * Publisher guidance bars AI first drafts; section plans are scaffolding, not candidate submission prose.
+
+## 2026-12-09: P2
+
+Plan
+* Audit candidate references already identified in the repository.
+* Record the primary verification source next to each entry; keep out unverified or unnecessary candidates.
+* Have the author independently select and verify references for publication.
+
+Outcome
+* Checked the existing reference candidates against publisher records, DOI registrations, OEIS, arXiv or the original archived work; annotated each candidate with that source.
+* Python: 17 passed. BibTeX parsed the source with the plain style. No LaTeX input change in this mission.
+* The bibliography for submission must be selected and reverified by the author; other literature-map entries were not promoted into refs.bib.
