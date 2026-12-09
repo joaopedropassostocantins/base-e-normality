@@ -47,3 +47,15 @@ Outcome
 * Delivered internal checkpoints and distinguished finite-precision PSLQ from exact exclusions.
 * Python: 17 passed; the integer example and existing witness script were run. TeX content unchanged.
 * Manuscript sections require author-written prose for the Monthly under publisher rules.
+
+## 2026-12-09: P4
+
+Plan
+* Audit the radix-economy model and its limitations.
+* Separate the two spiral systems and review sphere/Hopf claims.
+* Prioritize questions answerable without assuming normality.
+
+Outcome
+* Added internal author notes on radix relaxation, free versus pruned spirals, Pisot collapse, and precise levels of the Hopf picture.
+* Python: 17 passed. Tectonic compiled the authoring scaffold.
+* Narrative sections for the Monthly require author-written prose; no submission prose created.
