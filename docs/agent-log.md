@@ -102,3 +102,5 @@ Plan
 * Use RatFunc.algEquivOfTranscendental and the existing periodicity lemma.
 * Transport algebraicity to RatFunc; a constant would contradict irrationality.
 * Push the proof and check the lean job and printed axioms.
+
+* L1 CI iteration 1 (run 48299933141): elaborator found competing rational algebra instances; infer the equivalence and use its own scalar map explicitly in iteration 2.

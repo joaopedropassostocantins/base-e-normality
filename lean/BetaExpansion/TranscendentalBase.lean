@@ -12,19 +12,19 @@ theorem not_eventuallyPeriodic_of_transcendental_base
   intro hp
   let K := IntermediateField.adjoin ℚ ({β} : Set ℝ)
   let y : K := ⟨value β d, value_mem_adjoin_of_eventuallyPeriodic hβ hd hp⟩
-  let f : RatFunc ℚ ≃ₐ[ℚ] K := RatFunc.algEquivOfTranscendental β htr
-  have hy : IsAlgebraic ℚ y := IntermediateField.isAlgebraic_iff.mpr ha
-  have hz : IsAlgebraic ℚ (f.symm y) := hy.algHom f.symm.toAlgHom
+  let f := RatFunc.algEquivOfTranscendental β htr
+  have hy := (IntermediateField.isAlgebraic_iff (S := K) (x := y)).mpr ha
   have hc : ∃ q : ℚ, f.symm y = RatFunc.C q := by
     by_contra hn
-    exact RatFunc.transcendental_of_ne_C _ hn hz
+    exact RatFunc.transcendental_of_ne_C _ hn (hy.algHom f.symm.toAlgHom)
   obtain ⟨q, hq⟩ := hc
   have h' := congrArg f hq
-  have hyq : y = algebraMap ℚ K q := by
-    simpa only [AlgEquiv.apply_symm_apply, ← RatFunc.algebraMap_eq_C, AlgEquiv.commutes] using h'
+  have hconst := f.commutes q
+  change f (RatFunc.C q) = _ at hconst
+  rw [f.apply_symm_apply, hconst] at h'
   apply hi
   refine ⟨q, ?_⟩
-  exact (congrArg (fun z : K => (z : ℝ)) hyq).symm
+  exact (congrArg (fun z : K => (z : ℝ)) h').symm
 
 #print axioms not_eventuallyPeriodic_of_transcendental_base
 
